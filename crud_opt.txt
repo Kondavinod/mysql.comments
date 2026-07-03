@@ -1,0 +1,35 @@
+-- CRUD OPERATIONS
+
+-- Create Operation
+-- Create a database
+CREATE DATABASE curd_opt;
+USE curd_opt;
+
+-- Create a table
+CREATE TABLE employee (
+    id INT,
+    name VARCHAR(20) NOT NULL,
+    email VARCHAR(50) UNIQUE,
+    age INT
+);
+
+DESC employee;
+
+-- Insert data
+INSERT INTO employee VALUES (1, 'vinod', 'vinod@gmail.com', 20);
+
+-- Read Operation
+SELECT * FROM employee;
+
+-- Update Operation
+UPDATE employee
+SET name = 'konda vinod'
+WHERE id = 1;
+
+SELECT * FROM employee;
+
+-- Delete Operation
+DELETE FROM employee
+WHERE id = 1;
+
+SELECT * FROM employee;
